@@ -1,0 +1,23 @@
+{
+  "name": "worker-eu",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ts-node -T src/main.ts",
+    "start:dev": "ts-node-dev --transpile-only src/main.ts"
+  },
+  "dependencies": {
+    "@nestjs/common":           "^11.1.27",
+    "@nestjs/core":             "^11.1.27",
+    "@nestjs/platform-express": "^11.1.27",
+    "reflect-metadata":         "^0.2.2",
+    "rxjs":                     "^7.8.0",
+    "multer":                   "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/multer": "^1.4.12",
+    "@types/node":   "^22.0.0",
+    "ts-node":       "^10.9.2",
+    "ts-node-dev":   "^2.0.0",
+    "typescript":    "^5.7.0"
+  }
+}
